@@ -11,7 +11,7 @@ Casa Oliva é um projeto demonstrativo independente do portfólio de Natalia Tho
 
 ## Identidade visual
 
-Use vermelho italiano #912E30, creme artesanal #F4E5CB, verde oliva #53603C, marrom madeira #79513A e café profundo #30231D. Preserve o caráter de cantina tradicional, familiar e sofisticada, com materiais naturais, luz quente e composição editorial. Cormorant Garamond e DM Sans são propostas tipográficas.
+Use vermelho italiano #912E30, creme artesanal #F4E5CB, verde oliva #53603C, marrom madeira #79513A e café profundo #30231D. Preserve o caráter de cantina tradicional, familiar e sofisticada, com materiais naturais, luz quente e composição editorial. Cormorant Garamond e DM Sans compõem a proposta tipográfica implementada na Etapa 02. Consulte DESIGN_SYSTEM.md antes de alterar a identidade. Use tokens semânticos no CSS e no Tailwind, reutilize os componentes existentes e aplique xadrez, textura e ornamentos com parcimônia. Preserve proporções e contraste dos logotipos. A proposta visual exige aprovação da desenvolvedora.
 
 ## Qualidade
 

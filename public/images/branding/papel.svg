@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 137 113" width="137" height="113">
+  <filter id="fiber">
+    <feTurbulence type="fractalNoise" baseFrequency=".62 .95" numOctaves="3" seed="17" stitchTiles="stitch"/>
+  </filter>
+  <rect width="100%" height="100%" filter="url(#fiber)" opacity=".2"/>
+</svg>

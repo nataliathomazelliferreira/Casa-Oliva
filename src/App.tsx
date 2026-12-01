@@ -1,27 +1,49 @@
-const palette = [
-  { name: 'Vermelho italiano', color: 'bg-italiano' },
-  { name: 'Creme artesanal', color: 'bg-artesanal' },
-  { name: 'Verde oliva', color: 'bg-oliva' },
-  { name: 'Marrom madeira', color: 'bg-madeira' },
-  { name: 'Café profundo', color: 'bg-cafe' },
-] as const
+import { Container } from './components/layout/Container'
+import { BrandLogo } from './components/ui/BrandLogo'
+import { DecorativeDivider } from './components/ui/DecorativeDivider'
+import { Eyebrow } from './components/ui/Eyebrow'
+import { TextLink } from './components/ui/TextLink'
+import { StyleGuideSamples } from './sections/StyleGuideSamples'
 
 export default function App() {
   return (
-    <main className="grid min-h-dvh place-items-center px-6 py-12 text-center">
-      <div className="space-y-4">
-        <h1 className="font-serif text-5xl sm:text-7xl">Casa Oliva</h1>
-        <p className="text-xl sm:text-2xl">A tradição começa pelas mãos.</p>
-        <p className="text-sm">Projeto demonstrativo — Fundação técnica.</p>
-        <ul aria-label="Paleta Casa Oliva" className="mt-6 flex flex-wrap justify-center gap-2">
-          {palette.map(({ name, color }) => (
-            <li key={name}>
-              <span aria-hidden="true" className={`block size-6 rounded-full border border-cafe ${color}`} />
-              <span className="sr-only">{name}</span>
-            </li>
-          ))}
-        </ul>
-      </div>
-    </main>
+    <>
+      <a className="skip-link" href="#conteudo">Ir para o conteúdo</a>
+      <header id="inicio" className="masthead on-dark">
+        <Container className="masthead-bar">
+          <Eyebrow>Casa Oliva <span className="masthead-bar-dot" aria-hidden="true">·</span> Manual de marca</Eyebrow>
+          <nav aria-label="Guia visual">
+            <TextLink href="#paleta">Paleta</TextLink>
+            <TextLink href="#tipografia">Tipografia</TextLink>
+            <TextLink href="#componentes">Componentes</TextLink>
+          </nav>
+        </Container>
+        <div className="masthead-frame">
+          <div className="masthead-inside">
+            <h1 className="brand-title">
+              <span className="sr-only">Casa Oliva — Pasta Artigianale</span>
+              <BrandLogo tone="light" alt="" />
+            </h1>
+            <DecorativeDivider />
+            <p className="masthead-tagline">A tradição começa pelas mãos.</p>
+          </div>
+        </div>
+        <div className="gingham masthead-gingham" aria-hidden="true" />
+      </header>
+      <main id="conteudo" tabIndex={-1}>
+        <Container>
+          <StyleGuideSamples />
+        </Container>
+      </main>
+      <footer className="brand-footer on-dark">
+        <Container>
+          <BrandLogo variant="horizontal" tone="light" />
+          <p className="type-feature">A tradição começa pelas mãos.</p>
+          <DecorativeDivider />
+          <p className="type-caption">Projeto demonstrativo · Identidade visual em avaliação</p>
+          <TextLink href="#inicio">Voltar ao início <span aria-hidden="true">↑</span></TextLink>
+        </Container>
+      </footer>
+    </>
   )
 }

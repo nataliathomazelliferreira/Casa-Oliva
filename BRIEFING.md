@@ -19,7 +19,9 @@ O tom de voz é afetivo, elegante e sensorial.
 ## Propostas sujeitas à validação
 
 - Público proposto: casais, famílias, amigos e apreciadores da gastronomia italiana.
-- Tipografia preliminar: Cormorant Garamond para títulos e DM Sans para textos e elementos funcionais.
+- Tipografia aplicada para avaliação: Cormorant Garamond em títulos e destaques, DM Sans em conteúdo funcional. As famílias são locais e licenciadas sob SIL OFL 1.1.
+- Logotipo preliminar com ramo de oliveira original, nome serifado e assinatura PASTA ARTIGIANALE. As variantes, o monograma e o favicon aguardam aprovação visual.
+- Tratamento gráfico proposto: xadrez vermelho e creme, textura de papel, filetes, molduras finas e ornamentos botânicos. A página temporária reúne essas aplicações no sistema descrito em [DESIGN_SYSTEM.md](DESIGN_SYSTEM.md).
 - Frase conceitual: “A tradição começa pelas mãos.”
 
 ## Abertura prevista — Dos ingredientes à mesa

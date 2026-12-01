@@ -6,7 +6,7 @@ A experiência prevista apresenta a transformação dos ingredientes até o prat
 
 ## Estado do desenvolvimento
 
-A Etapa 01 entrega a fundação técnica e uma tela temporária que apresenta a paleta do projeto. A etapa aguarda validação da desenvolvedora.
+A Etapa 02 apresenta a proposta de identidade visual em uma página temporária com marca, conceito, paleta, tipografia, logotipos, grafismos e componentes interativos. Os exemplos mantêm seu estado na página e aguardam avaliação visual. Consulte [DESIGN_SYSTEM.md](DESIGN_SYSTEM.md) para a documentação do sistema.
 
 ## Tecnologias
 
@@ -39,7 +39,7 @@ O build verifica os tipos e gera os arquivos estáticos em `dist/`. O comando `p
 - `public/` guarda os arquivos estáticos de branding, cenas, cardápio, restaurante, fontes e ícones.
 - `src/App.tsx` e `src/main.tsx` contêm a tela temporária e o ponto de entrada.
 - `src/styles/` reúne os estilos globais e os tokens da paleta.
-- `src/components/` e `src/sections/` reservam espaço para componentes e seções.
+- `src/components/` e `src/sections/` reúnem os componentes reutilizáveis e as seções da apresentação.
 - `src/features/` reserva módulos para cardápio e reservas.
 - `src/assets/`, `src/data/`, `src/hooks/`, `src/lib/` e `src/types/` reservam espaço para recursos e código compartilhado.
 - [BRIEFING.md](BRIEFING.md) registra a direção criativa, [ROADMAP.md](ROADMAP.md) acompanha as etapas e [AGENTS.md](AGENTS.md) reúne as diretrizes de desenvolvimento.

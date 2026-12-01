@@ -1,7 +1,10 @@
 # Roadmap da Casa Oliva
 
-- [ ] 01. Fundação técnica e configuração do repositório — aguardando validação da desenvolvedora após a implementação.
-- [ ] 02. Identidade visual e sistema de design.
+- [x] 01. Fundação técnica e configuração do repositório — validada tecnicamente antes da Etapa 02.
+- [ ] 02. Identidade visual e sistema de design — aguardando aprovação visual da desenvolvedora.
+  - [x] Paleta semântica, tipografia local e padrões de layout e movimento.
+  - [x] Proposta vetorial, favicon e grafismos.
+  - [x] Componentes reutilizáveis, apresentação temporária e documentação.
 - [ ] 03. Produção de recursos fotográficos.
 - [ ] 04. Abertura cinematográfica.
 - [ ] 05. Homepage e navegação.
