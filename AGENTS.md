@@ -1,0 +1,26 @@
+# Casa Oliva
+
+Casa Oliva é um projeto demonstrativo independente do portfólio de Natalia Thomazelli Ferreira. Apresenta um restaurante italiano fictício especializado em massas artesanais. Consulte BRIEFING.md e ROADMAP.md antes de implementar novas etapas e aguarde aprovação expressa antes de avançar de etapa.
+
+## Stack e arquitetura
+
+- Use React, Vite, TypeScript, Tailwind CSS com o plugin oficial do Vite, Motion via `motion/react`, Lucide React, ESLint e npm. Preserve o package-lock.json e evite dependências desnecessárias.
+- Use `components/layout` para estrutura, `components/ui` para elementos reutilizáveis, `components/cinematic` para elementos da abertura, `sections` para compor a página e `features` para cardápio e reservas. Coloque dados, hooks, utilitários, tipos e estilos compartilhados nos diretórios correspondentes.
+- Use PascalCase para componentes e tipos, camelCase para funções e variáveis, prefixo `use` para hooks e kebab-case para arquivos de mídia.
+- Mantenha TypeScript estrito. Modele estados e dados explicitamente, trate valores ausentes e evite `any`, coerções e supressões de erros.
+
+## Identidade visual
+
+Use vermelho italiano #912E30, creme artesanal #F4E5CB, verde oliva #53603C, marrom madeira #79513A e café profundo #30231D. Preserve o caráter de cantina tradicional, familiar e sofisticada, com materiais naturais, luz quente e composição editorial. Cormorant Garamond e DM Sans são propostas tipográficas.
+
+## Qualidade
+
+- Projete mobile-first e valide a leitura em telas estreitas e amplas.
+- Use HTML semântico, hierarquia de títulos, foco visível, contraste adequado, navegação por teclado e textos alternativos quando pertinentes.
+- Respeite `prefers-reduced-motion` em CSS e Motion. Preserve conteúdo e navegação com movimento reduzido.
+- Otimize tamanho e dimensões das imagens, reserve espaço para evitar deslocamentos e carregue sob demanda recursos fora da primeira dobra. Meça o impacto de mídia e animações em dispositivos móveis.
+- Execute lint, verificação de tipos e build antes de entregar.
+
+## Limites do projeto
+
+Identifique a experiência como demonstrativa. São proibidos transações e reservas reais, uso de dados pessoais reais e invenção de depoimentos ou resultados comerciais. Commits, pushes e publicações exigem autorização expressa.

@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+@theme {
+  --color-italiano: #912e30;
+  --color-artesanal: #f4e5cb;
+  --color-oliva: #53603c;
+  --color-madeira: #79513a;
+  --color-cafe: #30231d;
+}
+
+@layer base {
+  *, *::before, *::after {
+    box-sizing: border-box;
+  }
+
+  body {
+    margin: 0;
+    background-color: var(--color-artesanal);
+    color: var(--color-italiano);
+    font-family: system-ui, sans-serif;
+  }
+
+  :focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 4px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+}
