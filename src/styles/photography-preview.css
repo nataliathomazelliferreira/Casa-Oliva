@@ -1,0 +1,26 @@
+@layer components {
+  .photo-intro { max-width: var(--reading-width); }
+  .photo-group { margin-block-start: var(--space-xl); }
+  .photo-group > .type-secondary { margin-block-start: var(--space-xs); }
+  .photo-grid {
+    display: grid;
+    gap: var(--space-lg);
+    margin-block-start: var(--space-md);
+  }
+  .photo-grid > li {
+    display: grid;
+    align-content: start;
+    min-width: 0;
+    gap: var(--space-xs);
+  }
+  .photo-grid .asset-image { margin-block-end: var(--space-xs); }
+  .photo-price { color: var(--color-primary); font-weight: 700; }
+
+  @media (min-width: 40rem) {
+    .photo-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  }
+
+  @media (min-width: 64rem) {
+    .photo-grid--three { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  }
+}

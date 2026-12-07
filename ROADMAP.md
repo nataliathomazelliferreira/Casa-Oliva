@@ -5,7 +5,10 @@
   - [x] Paleta semântica, tipografia local e padrões de layout e movimento.
   - [x] Proposta vetorial, favicon e grafismos.
   - [x] Componentes reutilizáveis, apresentação temporária e documentação.
-- [ ] 03. Produção de recursos fotográficos.
+- [ ] 03. Recursos fotográficos e cinematográficos — aguardando produção, integração e aprovação das fotografias definitivas.
+  - [x] Inventário e direção fotográfica.
+  - [x] Dados tipados, componente de imagem e prévia temporária.
+  - [ ] Receber, integrar e aprovar as 13 fotografias.
 - [ ] 04. Abertura cinematográfica.
 - [ ] 05. Homepage e navegação.
 - [ ] 06. Cardápio digital interativo.

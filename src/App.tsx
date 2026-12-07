@@ -3,6 +3,7 @@ import { BrandLogo } from './components/ui/BrandLogo'
 import { DecorativeDivider } from './components/ui/DecorativeDivider'
 import { Eyebrow } from './components/ui/Eyebrow'
 import { TextLink } from './components/ui/TextLink'
+import { PhotographyPreview } from './sections/PhotographyPreview'
 import { StyleGuideSamples } from './sections/StyleGuideSamples'
 
 export default function App() {
@@ -16,6 +17,7 @@ export default function App() {
             <TextLink href="#paleta">Paleta</TextLink>
             <TextLink href="#tipografia">Tipografia</TextLink>
             <TextLink href="#componentes">Componentes</TextLink>
+            <TextLink href="#fotografia">Fotografia</TextLink>
           </nav>
         </Container>
         <div className="masthead-frame">
@@ -33,6 +35,7 @@ export default function App() {
       <main id="conteudo" tabIndex={-1}>
         <Container>
           <StyleGuideSamples />
+          <PhotographyPreview />
         </Container>
       </main>
       <footer className="brand-footer on-dark">

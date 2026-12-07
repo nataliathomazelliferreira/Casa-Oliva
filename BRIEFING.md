@@ -33,6 +33,8 @@ O tom de voz é afetivo, elegante e sensorial.
 
 A implementação futura poderá explorar scrollytelling, animações sincronizadas à rolagem, parallax, seções sticky, sequências de imagens quando tecnicamente adequadas, revelação progressiva de texto, transições e profundidade visual.
 
+A direção de fotografia e os enquadramentos propostos para cenas, pratos e ambientes fictícios estão em [ASSETS.md](ASSETS.md). A produção e a validação das fotos definitivas estão pendentes.
+
 ## Arquitetura e funcionalidades previstas
 
 Abertura cinematográfica, Nossa história, Processo artesanal, Cardápio, Ambiente do restaurante, Reservas demonstrativas e Rodapé.

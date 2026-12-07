@@ -1,0 +1,28 @@
+@layer components {
+  .asset-image {
+    position: relative;
+    display: grid;
+    overflow: hidden;
+    min-width: 0;
+    background: var(--color-surface-alt);
+  }
+
+  .asset-image > img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+  }
+
+  .asset-image-placeholder {
+    display: grid;
+    place-content: center;
+    justify-items: center;
+    gap: var(--space-xs);
+    border: var(--line-thin) solid var(--color-border);
+    color: var(--color-ink-muted);
+    padding: var(--space-sm);
+    font-size: .8125rem;
+    text-align: center;
+  }
+}

@@ -1,5 +1,7 @@
 @import "tailwindcss";
 @import "./style-guide.css";
+@import "./asset-image.css";
+@import "./photography-preview.css";
 
 @font-face {
   font-family: "Cormorant Garamond";

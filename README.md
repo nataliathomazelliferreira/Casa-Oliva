@@ -8,6 +8,8 @@ A experiência prevista apresenta a transformação dos ingredientes até o prat
 
 A Etapa 02 apresenta a proposta de identidade visual em uma página temporária com marca, conceito, paleta, tipografia, logotipos, grafismos e componentes interativos. Os exemplos mantêm seu estado na página e aguardam avaliação visual. Consulte [DESIGN_SYSTEM.md](DESIGN_SYSTEM.md) para a documentação do sistema.
 
+Ao fim dessa página, o link **Fotografia** leva à prévia da Etapa 03. Ela reúne o storyboard, os pratos demonstrativos e os ambientes fictícios. Os caminhos, formatos e estados de disponibilidade constam em [ASSETS.md](ASSETS.md).
+
 ## Tecnologias
 
 React, Vite, TypeScript, Tailwind CSS com o plugin oficial do Vite, Motion, Lucide React, ESLint e npm. Motion e Lucide React estão disponíveis para as próximas etapas.
