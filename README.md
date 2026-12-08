@@ -18,6 +18,10 @@ A Etapa 08 refina a montagem cinematográfica, a hierarquia editorial e as inter
 
 A auditoria da Etapa 09 está registrada em [QA_REPORT.md](QA_REPORT.md), com verificações realizadas, resultados de laboratório e pendências de publicação.
 
+## Hospedagem
+
+O projeto foi preparado para Cloudflare Workers Static Assets com Workers Builds conectado ao GitHub. A publicação aguarda autorização. Consulte [DEPLOYMENT.md](DEPLOYMENT.md) para os campos do painel, validação local e rollback.
+
 ## Tecnologias
 
 React, Vite, TypeScript, Tailwind CSS com o plugin oficial do Vite, Motion, Lucide React, ESLint e npm. Motion e Lucide React estão disponíveis para as próximas etapas.

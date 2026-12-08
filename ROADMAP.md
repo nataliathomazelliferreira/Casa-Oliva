@@ -31,3 +31,6 @@
   - [x] Build, lint, auditoria npm e testes locais em Edge.
   - [ ] Revisar os resultados de performance móvel e as verificações em outros navegadores e dispositivos antes da publicação.
 - [ ] 10. Hospedagem e integração ao portfólio.
+  - [ ] 10.1 Preparação para Cloudflare Workers — preparada e aguardando aprovação.
+    - [x] Configuração estática do Wrangler e instruções do Workers Builds.
+    - [ ] Autorizar e executar a publicação inicial.
