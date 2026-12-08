@@ -20,7 +20,9 @@
 - [ ] 06. Cardápio digital interativo — implementado e aguardando aprovação visual.
   - [x] Seis pratos, filtros por categoria e fichas de detalhes.
   - [x] Integração com destaques, navegação e convite de reservas.
-- [ ] 07. Sistema demonstrativo de reservas.
+- [ ] 07. Sistema demonstrativo de reservas — implementado e aguardando aprovação visual.
+  - [x] Calendário local, seleção de convidados e horários fictícios.
+  - [x] Revisão, confirmação demonstrativa e integração à navegação.
 - [ ] 08. Animações e refinamento visual.
 - [ ] 09. Responsividade, acessibilidade e testes.
 - [ ] 10. Hospedagem e integração ao portfólio.

@@ -1,0 +1,76 @@
+@layer components {
+  .reservations-section { background: var(--color-surface-alt); }
+  .reservations-layout { display: grid; align-items: start; gap: clamp(1.75rem, 5vw, 4.5rem); }
+  .reservations-editorial { display: grid; gap: 1rem; justify-items: start; }
+  .reservations-editorial > p { max-width: 47ch; }
+  .reservations-editorial .asset-image { width: 100%; max-width: 30rem; }
+  .reservations-form-wrap {
+    min-width: 0; padding: clamp(.75rem, 3vw, 2rem); background: var(--color-surface);
+    border: 1px solid var(--color-border);
+  }
+  .reservation-form { margin-block-start: .9rem; }
+  .reservation-progress {
+    display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .45rem;
+    border-block-end: 1px solid var(--color-border); padding-block-end: 1rem;
+  }
+  .reservation-progress li {
+    display: grid; justify-items: start; align-content: start; gap: .32rem;
+    color: var(--color-ink-muted); font-size: .8125rem; line-height: 1.3;
+  }
+  .reservation-progress li > span:first-child {
+    display: grid; place-items: center; inline-size: 1.85rem; block-size: 1.85rem;
+    border: 1px solid currentColor; transition: background-color var(--duration-fast), color var(--duration-fast);
+  }
+  .reservation-progress li[aria-current="step"] { color: var(--color-primary); font-weight: 700; text-decoration: underline; text-underline-offset: .25em; }
+  .reservation-progress li[aria-current="step"] > span:first-child { background: var(--color-primary); color: var(--color-on-dark); }
+  .reservation-progress li[data-complete="true"] { color: var(--color-success); }
+  .reservation-panel { display: grid; align-content: start; gap: .85rem; padding-block-start: 1.25rem; }
+  .reservation-step-heading { scroll-margin-block-start: 5rem; }
+  .reservation-label { font-size: .875rem; font-weight: 700; margin-block-end: .38rem; }
+  .reservation-panel fieldset { min-width: 0; }
+  .calendar-toolbar { display: flex; align-items: center; justify-content: space-between; gap: .3rem; }
+  .calendar-toolbar p { text-align: center; font-weight: 700; }
+  .calendar-toolbar p::first-letter { text-transform: uppercase; }
+  .calendar-arrow {
+    display: grid; place-items: center; inline-size: 2.75rem; block-size: 2.75rem;
+    border: 1px solid var(--color-border); color: var(--color-primary);
+  }
+  .calendar-arrow:disabled { opacity: .5; }
+  .calendar-grid {
+    display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 2px;
+    margin-block: .45rem .65rem;
+  }
+  .calendar-grid abbr { text-align: center; color: var(--color-ink-muted); font-size: .8125rem; text-decoration: none; }
+  .calendar-grid button {
+    min-inline-size: 0; min-block-size: 2.3rem; position: relative;
+    border: 1px solid transparent; font-weight: 600;
+    transition: background-color var(--duration-fast), color var(--duration-fast), border-color var(--duration-fast);
+  }
+  .calendar-grid button:focus-visible { z-index: 1; outline-offset: -2px; }
+  .calendar-grid button:hover:not(:disabled), .calendar-arrow:hover:not(:disabled) { background: var(--color-surface-alt); }
+  .calendar-grid button[aria-current="date"] { text-decoration: underline; text-underline-offset: .25em; }
+  .calendar-grid button[aria-pressed="true"]:not(:disabled) { background: var(--color-primary); color: var(--color-on-dark); }
+  .calendar-grid button[aria-pressed="true"]:focus-visible { outline-color: var(--color-on-dark); }
+  .calendar-grid button:disabled, .reservation-slots button:disabled {
+    color: var(--color-ink-muted); text-decoration: line-through; cursor: not-allowed;
+  }
+  .guest-controls, .reservation-actions, .reservation-slots { display: flex; align-items: center; flex-wrap: wrap; gap: .5rem; }
+  .guest-controls { margin-block-start: .45rem; }
+  .guest-controls output { min-inline-size: 5.25rem; text-align: center; font-variant-numeric: tabular-nums; }
+  .guest-controls .button { min-inline-size: 2.75rem; }
+  .reservation-actions { margin-block-start: .25rem; }
+  .reservation-slots .button { min-inline-size: 4rem; padding-inline: .56rem; font-variant-numeric: tabular-nums; }
+  .reservation-summary > div {
+    display: grid; grid-template-columns: minmax(0, 6.25rem) minmax(0, 1fr); gap: .5rem;
+    padding-block: .58rem; border-block-start: 1px solid var(--color-border);
+  }
+  .reservation-summary dt, .reservation-success { display: flex; gap: .4rem; align-items: center; font-weight: 700; }
+  .reservation-summary dt svg, .reservation-success svg { flex: none; }
+  .reservation-success { color: var(--color-success); }
+  .reservation-error { color: var(--color-error); font-weight: 700; border-inline-start: 2px solid; padding-inline-start: .6rem; }
+  @media (min-width: 44rem) {
+    .reservations-layout { grid-template-columns: minmax(0, .85fr) minmax(0, 1.15fr); }
+    .reservation-panel { min-block-size: 35rem; }
+    .calendar-grid button { min-block-size: 2.75rem; }
+  }
+}

@@ -21,4 +21,4 @@ A grade passa de uma para duas e três colunas de acordo com a largura disponív
 
 Edite `src/data/menu.ts` para adicionar, remover ou atualizar pratos. Use um identificador único, uma categoria suportada e um preço numérico. Para novas imagens, confira o arquivo local, a proporção, as dimensões, o texto alternativo e registre proveniência no inventário. Ajuste a seleção de destaques em `FeaturedMenu` se necessário e revise categorias, contagens, detalhes e preços.
 
-Pratos, preços e ingredientes são ilustrativos. Reservas completas pertencem à Etapa 07.
+Pratos, preços e ingredientes são ilustrativos. O link de reserva abre a seção da simulação demonstrativa, documentada em [RESERVATIONS.md](RESERVATIONS.md).

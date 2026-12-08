@@ -63,7 +63,6 @@
   .dish-heading { display: flex; flex-wrap: wrap; gap: .35rem .7rem; align-items: baseline; justify-content: space-between; margin: .9rem 0 .5rem; }
   .dish-heading h3 { font-size: clamp(1.65rem, 2.8vw, 2.3rem); }
   .dish-heading p { font-weight: 700; color: var(--color-primary); white-space: nowrap; }
-  .reservation-disclosure > summary::-webkit-details-marker { display: none; }
   .restaurant-heading { margin-block-end: 2rem; }
   .restaurant-photos { display: grid; gap: 1.35rem; }
   .restaurant-photos figcaption {
@@ -71,12 +70,6 @@
     border-block-end: 1px solid color-mix(in srgb, var(--color-border) 45%, transparent);
   }
 
-  .reservation-section { background: var(--color-secondary); position: relative; isolation: isolate; }
-  .reservation-photo { max-height: 23rem; }
-  .reservation-inner { padding-block: clamp(2.5rem, 7vw, 6.5rem); }
-  .reservation-copy { display: grid; gap: 1rem; max-width: 33rem; }
-  .reservation-copy .decorative-divider { width: 7rem; }
-  .reservation-disclosure p { max-width: 42ch; margin-top: .85rem; }
   .site-footer { background: var(--color-surface-dark); padding-block: 3.5rem 1.6rem; }
   .site-footer .brand-logo { width: min(16rem, 100%); margin-block-end: .8rem; }
   .site-footer-main { display: grid; gap: 1.1rem; }
@@ -98,8 +91,6 @@
     .restaurant-photos { grid-template-columns: minmax(0,1.35fr) minmax(0,1fr) minmax(0,.88fr); align-items: end; }
     .restaurant-photos > div:nth-child(2) { padding-block-end: 2rem; }
     .restaurant-photos > div:nth-child(3) { padding-block-end: 4rem; }
-    .reservation-photo { position: absolute; inset: 0 0 0 auto; width: 48%; height: 100%; max-height: none; z-index: -1; }
-    .reservation-copy { max-width: 45%; }
     .site-footer-main { grid-template-columns: 1fr auto; align-items: center; }
   }
   @media (min-width: 54rem) {

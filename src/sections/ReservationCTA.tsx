@@ -1,25 +1,27 @@
 import { Container } from '../components/layout/Container'
 import { AssetImage } from '../components/ui/AssetImage'
-import { DecorativeDivider } from '../components/ui/DecorativeDivider'
-import { Reveal } from '../components/ui/Reveal'
+import { Ornament } from '../components/ui/Ornament'
 import { SectionHeading } from '../components/ui/SectionHeading'
 import { restaurantGallery } from '../data/photography'
+import { ReservationFlow } from '../features/reservations/ReservationFlow'
 
 export function ReservationCTA() {
   const table = restaurantGallery.find(({ id }) => id === 'mesa-posta')
+
   return (
-    <section id="reservas" tabIndex={-1} className="reservation-section on-dark" aria-labelledby="titulo-reserva">
-      {table && <AssetImage className="reservation-photo" asset={table.image} width={table.image.width} height={table.image.height} objectPosition="50% 62%" />}
-      <Container className="reservation-inner">
-        <Reveal className="reservation-copy">
-          <DecorativeDivider />
-          <SectionHeading id="titulo-reserva" label="Reservas demonstrativas">Uma mesa espera por você.</SectionHeading>
-          <p>Reúna quem você ama e descubra o prazer de uma massa preparada com cuidado.</p>
-          <details className="reservation-disclosure">
-            <summary className="button button--light">Simular uma reserva</summary>
-            <p>A simulação de reservas estará disponível na etapa dedicada a essa funcionalidade. Esta apresentação é demonstrativa.</p>
-          </details>
-        </Reveal>
+    <section id="reservas" tabIndex={-1} className="home-section reservations-section" aria-labelledby="titulo-reserva">
+      <Container className="reservations-layout">
+        <div className="reservations-editorial">
+          <Ornament kind="olive" />
+          <SectionHeading id="titulo-reserva" label="Reserve sua mesa">Uma mesa espera por você.</SectionHeading>
+          <p>Reúna quem você ama e descubra o prazer de uma massa preparada com cuidado. Afinal, os melhores momentos acontecem à mesa.</p>
+          <a className="button button--secondary" href="#simulacao-reserva">Simular uma reserva</a>
+          {table && <AssetImage asset={table.image} width={table.image.width} height={table.image.height} />}
+        </div>
+        <div id="simulacao-reserva" tabIndex={-1} className="reservations-form-wrap">
+          <p className="type-secondary">Simulação de reserva — projeto demonstrativo.</p>
+          <ReservationFlow />
+        </div>
       </Container>
     </section>
   )
