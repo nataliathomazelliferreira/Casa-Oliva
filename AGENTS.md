@@ -17,7 +17,7 @@ Use vermelho italiano #912E30, creme artesanal #F4E5CB, verde oliva #53603C, mar
 
 - Projete mobile-first e valide a leitura em telas estreitas e amplas.
 - Use HTML semântico, hierarquia de títulos, foco visível, contraste adequado, navegação por teclado e textos alternativos quando pertinentes.
-- Preserve a rolagem nativa. Na abertura, use valores Motion para opacidade e transformações, reserve espaço para a mídia e priorize a primeira foto. Respeite `prefers-reduced-motion` em CSS e Motion e mantenha a sequência estática, seus textos e destinos navegáveis. Consulte CINEMATIC.md.
+- Preserve a rolagem nativa. Na abertura, use valores Motion para opacidade e transformações, reserve espaço para a mídia e priorize a primeira foto. Respeite `prefers-reduced-motion` em CSS e Motion e mantenha a sequência estática, seus textos e destinos navegáveis. Consulte CINEMATIC.md e MOTION.md. Use as curvas e os tempos compartilhados e reserve progressão por rolagem à abertura cinematográfica.
 - Otimize tamanho e dimensões das imagens, reserve espaço para evitar deslocamentos e carregue sob demanda recursos fora da primeira dobra. Meça o impacto de mídia e animações em dispositivos móveis.
 - Consulte ASSETS.md para direção fotográfica, proveniência e inventário. Use AssetImage e caminhos relativos à base do Vite. Marque fotografias como disponíveis somente após confirmar o arquivo local e registrar a origem e a licença.
 - Execute lint, verificação de tipos e build antes de entregar.

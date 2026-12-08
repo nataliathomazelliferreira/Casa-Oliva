@@ -22,7 +22,7 @@ export function ArtisanSection() {
             <AssetImage asset={preparation.image} width={preparation.image.width} height={preparation.image.height} />
           )}
         </Reveal>
-        <Reveal delay={.1}>
+        <Reveal delay={.08} effect="fade">
           <dl className="artisan-principles">
             {principles.map(([title, text]) => (
               <div key={title}><dt className="type-subtitle">{title}</dt><dd>{text}</dd></div>

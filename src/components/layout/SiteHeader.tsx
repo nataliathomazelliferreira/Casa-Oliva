@@ -1,6 +1,6 @@
 import { useRef, useState } from 'react'
 import { Menu, X } from 'lucide-react'
-import { useMotionValueEvent, useScroll } from 'motion/react'
+import { useMotionValueEvent, useScroll, useTransform } from 'motion/react'
 import { BrandLogo } from '../ui/BrandLogo'
 import { Container } from './Container'
 
@@ -11,15 +11,23 @@ export function SiteHeader() {
   const [scrolled, setScrolled] = useState(() => window.scrollY > 24)
   const toggle = useRef<HTMLButtonElement>(null)
   const { scrollY } = useScroll()
-  useMotionValueEvent(scrollY, 'change', (y) => setScrolled(y > 24))
+  const overOpening = useTransform(scrollY, (y) => y > 24)
+  useMotionValueEvent(overOpening, 'change', setScrolled)
 
   return (
-    <header className="site-header on-dark" data-solid={scrolled || open} onKeyDown={(event) => {
-      if (event.key === 'Escape' && open) {
-        setOpen(false)
-        toggle.current?.focus()
-      }
-    }}>
+    <header
+      className="site-header on-dark"
+      data-solid={scrolled || open}
+      onBlur={(event) => {
+        if (open && !event.currentTarget.contains(event.relatedTarget)) setOpen(false)
+      }}
+      onKeyDown={(event) => {
+        if (event.key === 'Escape' && open) {
+          setOpen(false)
+          toggle.current?.focus()
+        }
+      }}
+    >
       <Container className="site-header-inner">
         <a className="site-wordmark" href="#inicio" onClick={() => setOpen(false)}>
           <BrandLogo variant="horizontal" tone="light" />

@@ -14,6 +14,10 @@ A Etapa 06 apresenta o cardápio completo em `#cardapio`, com seis pratos, três
 
 Durante o desenvolvimento, acrescente `?guia=1` ao endereço local para acessar o manual de marca e a galeria técnica. Consulte [DESIGN_SYSTEM.md](DESIGN_SYSTEM.md) e [ASSETS.md](ASSETS.md) para os detalhes.
 
+A Etapa 08 refina a montagem cinematográfica, a hierarquia editorial e as interações do cardápio e das reservas. A etapa aguarda aprovação visual. Consulte [MOTION.md](MOTION.md) para os padrões de movimento.
+
+A auditoria da Etapa 09 está registrada em [QA_REPORT.md](QA_REPORT.md), com verificações realizadas, resultados de laboratório e pendências de publicação.
+
 ## Tecnologias
 
 React, Vite, TypeScript, Tailwind CSS com o plugin oficial do Vite, Motion, Lucide React, ESLint e npm. Motion e Lucide React estão disponíveis para as próximas etapas.

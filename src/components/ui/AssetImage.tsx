@@ -15,6 +15,8 @@ type AssetImageProps = {
   priority?: boolean
   fetchPriority?: 'high' | 'low' | 'auto'
   sizes?: string
+  onReady?: () => void
+  onFailure?: () => void
 }
 
 function imageUrl(path: ImagePath) {
@@ -31,7 +33,7 @@ export function AssetImage(props: AssetImageProps) {
 
 function ImageFrame({
   asset, width, height, className, aspectRatio = `${width} / ${height}`,
-  objectFit = 'cover', objectPosition = 'center', loading = 'lazy', priority = false, fetchPriority, sizes,
+  objectFit = 'cover', objectPosition = 'center', loading = 'lazy', priority = false, fetchPriority, sizes, onReady, onFailure,
 }: AssetImageProps) {
   const [failed, setFailed] = useState(false)
   const showImage = asset.status === 'available' && !failed
@@ -50,7 +52,11 @@ function ImageFrame({
           fetchPriority={priority ? 'high' : fetchPriority}
           decoding="async"
           style={{ objectFit, objectPosition }}
-          onError={() => setFailed(true)}
+          onLoad={onReady}
+          onError={() => {
+            setFailed(true)
+            onFailure?.()
+          }}
         />
       ) : (
         <div className="asset-image-placeholder">

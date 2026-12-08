@@ -28,7 +28,9 @@
     border-block-end: 1px solid color-mix(in srgb, var(--color-border) 55%, transparent);
     padding-block-end: .75rem;
   }
-  .menu-grid img { transition: transform var(--duration-fast) var(--ease-gentle); }
+  .dish-card .asset-image img { transition: transform var(--duration-image) var(--ease-gentle); }
+  .menu-filters .button { border-block-width: 1px 2px; }
+  .menu-filters [aria-pressed="true"] { border-block-end-color: var(--color-ink); }
   .menu-empty { padding-block: var(--space-lg); }
   .menu-ending {
     display: grid; justify-items: center; gap: var(--space-sm); text-align: center;
@@ -75,7 +77,7 @@
     .menu-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   }
   @media (hover: hover) and (prefers-reduced-motion: no-preference) {
-    .menu-grid .dish-card:hover img { transform: scale(1.025); }
+    .dish-card:is(:hover, :focus-within) .asset-image img { transform: scale(1.025); }
   }
   @media (prefers-reduced-motion: reduce) {
     .dish-dialog { transition: none; }

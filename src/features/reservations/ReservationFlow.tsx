@@ -3,6 +3,7 @@ import { CalendarDays, Check, Clock3, Users } from 'lucide-react'
 import { motion, useReducedMotion } from 'motion/react'
 import { Button } from '../../components/ui/Button'
 import { Eyebrow } from '../../components/ui/Eyebrow'
+import { editorialEase, motionDuration } from '../../lib/motion'
 import { ReservationCalendar } from './ReservationCalendar'
 import { fullDate, reservationRules, slotStatus, validateTable } from './reservationRules'
 import type { ReservationDetails, ReservationDraft, ReservationStep, TimeSlot, ValidationResult } from './reservationRules'
@@ -116,8 +117,8 @@ export function ReservationFlow() {
         ))}
       </ol>
       <motion.div key={step} className="reservation-panel"
-        initial={reduced ? false : { opacity: .9, y: 6 }} animate={{ opacity: 1, y: 0 }}
-        transition={{ duration: reduced ? 0 : .21 }}>
+        initial={reduced ? false : { opacity: .94, y: 6 }} animate={{ opacity: 1, y: 0 }}
+        transition={{ duration: reduced ? 0 : motionDuration.feedback, ease: editorialEase }}>
         <h3 ref={heading} tabIndex={-1} className="type-subtitle reservation-step-heading"
           lang={step === 'success' ? 'it' : undefined}>
           {titles[step]}

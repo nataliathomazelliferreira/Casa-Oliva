@@ -35,7 +35,7 @@ As famílias são distribuídas sob SIL Open Font License 1.1. Os avisos estão 
 
 A escala vai de `--space-xs` (0,5 rem) a `--space-xl` (2,5–5,5 rem). O gutter cresce de 1,25 a 4,5 rem. `Container` limita a composição a 76 rem, e textos longos usam a largura de leitura de 52 caracteres aproximados. A grade editorial tem uma coluna por padrão e duas a partir de 48 rem. Use borda de 1 px e raio de 2 px quando necessário. Há uma sombra discreta disponível como `--shadow-subtle`.
 
-As microinterações usam 180 ms e `cubic-bezier(.2, .65, .3, 1)`. A preferência por movimento reduzido remove a duração das transições e o deslocamento de pressão.
+As microinterações usam 180 ms e `cubic-bezier(.2, .65, .3, 1)`. A preferência por movimento reduzido remove a duração das transições e o deslocamento de pressão. As entradas editoriais, as microinterações de fotografia e os tempos de feedback do Motion estão documentados em [MOTION.md](MOTION.md).
 
 ## Componentes
 

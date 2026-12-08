@@ -23,6 +23,11 @@
 - [ ] 07. Sistema demonstrativo de reservas — implementado e aguardando aprovação visual.
   - [x] Calendário local, seleção de convidados e horários fictícios.
   - [x] Revisão, confirmação demonstrativa e integração à navegação.
-- [ ] 08. Animações e refinamento visual.
-- [ ] 09. Responsividade, acessibilidade e testes.
+- [ ] 08. Animações e refinamento visual — implementada e aguardando aprovação visual.
+  - [x] Auditoria visual e refinamento da homepage, da navegação, do cardápio e das reservas.
+  - [x] Revisão do ritmo cinematográfico e padronização de movimento.
+- [ ] 09. Responsividade, acessibilidade e testes — auditoria executada e aguardando aprovação da desenvolvedora.
+  - [x] Correções de navegação, contraste, responsividade e metadados.
+  - [x] Build, lint, auditoria npm e testes locais em Edge.
+  - [ ] Revisar os resultados de performance móvel e as verificações em outros navegadores e dispositivos antes da publicação.
 - [ ] 10. Hospedagem e integração ao portfólio.

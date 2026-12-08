@@ -6,6 +6,7 @@ import { DecorativeDivider } from '../../components/ui/DecorativeDivider'
 import { Eyebrow } from '../../components/ui/Eyebrow'
 import { Reveal } from '../../components/ui/Reveal'
 import { menuItems } from '../../data/menu'
+import { editorialEase, motionDuration } from '../../lib/motion'
 import type { MenuItem } from '../../data/menu'
 import { DishCard } from './DishCard'
 import type { OpenDish } from './DishCard'
@@ -52,7 +53,7 @@ export function MenuSection({ onOpen }: { onOpen: OpenDish }) {
                 layout={reduced ? false : 'position'}
                 initial={reduced ? false : { opacity: 0, y: 8 }}
                 animate={{ opacity: 1, y: 0 }}
-                transition={{ duration: reduced ? 0 : .22 }}
+                transition={{ duration: reduced ? 0 : motionDuration.feedback, ease: editorialEase }}
               >
                 <DishCard dish={dish} onOpen={onOpen} showCategory />
               </motion.li>

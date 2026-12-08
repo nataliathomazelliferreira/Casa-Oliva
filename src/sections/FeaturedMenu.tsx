@@ -20,7 +20,7 @@ export function FeaturedMenu({ onOpen }: { onOpen: OpenDish }) {
         <ul role="list" className="featured-dishes">
           {featured.map((dish, index) => (
             <li key={dish.id}>
-              <Reveal delay={index * .06}><DishCard dish={dish} onOpen={onOpen} /></Reveal>
+              <Reveal effect="fade" delay={index * .06}><DishCard dish={dish} onOpen={onOpen} /></Reveal>
             </li>
           ))}
         </ul>

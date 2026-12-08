@@ -18,8 +18,8 @@ export function OurStory() {
           <p>Inspirados nas antigas cantinas italianas, unimos o aconchego de uma refeição em família à delicadeza de uma experiência gastronômica especial.</p>
         </Reveal>
         {kitchen && (
-          <Reveal className="story-plate" delay={.08}>
-            <AssetImage asset={kitchen.image} width={kitchen.image.width} height={kitchen.image.height} />
+          <Reveal className="story-plate" effect="image" delay={.08}>
+            <AssetImage asset={kitchen.image} width={kitchen.image.width} height={kitchen.image.height} objectPosition="50% 66%" />
           </Reveal>
         )}
       </Container>

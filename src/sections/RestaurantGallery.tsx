@@ -14,12 +14,12 @@ export function RestaurantGallery() {
         </Reveal>
         <div className="restaurant-photos">
           {restaurantGallery.map(({ id, title, image }, index) => (
-            <Reveal key={id} delay={index * .08}>
-              <figure>
+            <figure key={id}>
+              <Reveal effect="image" delay={index * .07}>
                 <AssetImage asset={image} width={image.width} height={image.height} />
-                <figcaption>{title}</figcaption>
-              </figure>
-            </Reveal>
+              </Reveal>
+              <figcaption>{title}</figcaption>
+            </figure>
           ))}
         </div>
       </Container>
