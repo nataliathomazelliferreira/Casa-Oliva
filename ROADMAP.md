@@ -10,8 +10,13 @@
   - [x] Dados tipados, componente de imagem e prévia temporária.
   - [x] Integrar as 13 fotografias.
   - [ ] Aprovar visualmente a apresentação.
-- [ ] 04. Abertura cinematográfica.
-- [ ] 05. Homepage e navegação.
+- [ ] 04. Abertura cinematográfica — implementada e aguardando aprovação visual.
+  - [x] Montagem de quatro cenas, progresso e navegação para o conteúdo.
+  - [x] Versão estática com movimento reduzido e documentação técnica.
+- [ ] 05. Homepage e navegação — implementada e aguardando aprovação visual.
+  - [x] Homepage editorial e navegação responsiva.
+  - [x] Prévia expansível de seis pratos e interface demonstrativa de reservas.
+  - [x] Manual de marca e galeria técnica em desenvolvimento.
 - [ ] 06. Cardápio digital interativo.
 - [ ] 07. Sistema demonstrativo de reservas.
 - [ ] 08. Animações e refinamento visual.

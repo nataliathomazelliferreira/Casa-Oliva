@@ -28,7 +28,7 @@ export function PhotographyPreview() {
         </ol>
       </section>
 
-      <section className="photo-group" aria-labelledby="titulo-previa-menu">
+      <section className="photo-group" id="previa-cardapio" tabIndex={-1} aria-labelledby="titulo-previa-menu">
         <h3 id="titulo-previa-menu" className="type-subtitle">Prévia dos pratos</h3>
         <p className="type-secondary">Pratos e preços demonstrativos</p>
         <ul className="photo-grid photo-grid--three" role="list">

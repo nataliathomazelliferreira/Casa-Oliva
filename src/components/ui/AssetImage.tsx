@@ -13,6 +13,7 @@ type AssetImageProps = {
   objectPosition?: CSSProperties['objectPosition']
   loading?: 'lazy' | 'eager'
   priority?: boolean
+  fetchPriority?: 'high' | 'low' | 'auto'
   sizes?: string
 }
 
@@ -30,7 +31,7 @@ export function AssetImage(props: AssetImageProps) {
 
 function ImageFrame({
   asset, width, height, className, aspectRatio = `${width} / ${height}`,
-  objectFit = 'cover', objectPosition = 'center', loading = 'lazy', priority = false, sizes,
+  objectFit = 'cover', objectPosition = 'center', loading = 'lazy', priority = false, fetchPriority, sizes,
 }: AssetImageProps) {
   const [failed, setFailed] = useState(false)
   const showImage = asset.status === 'available' && !failed
@@ -46,7 +47,7 @@ function ImageFrame({
           width={width}
           height={height}
           loading={priority ? 'eager' : loading}
-          fetchPriority={priority ? 'high' : undefined}
+          fetchPriority={priority ? 'high' : fetchPriority}
           decoding="async"
           style={{ objectFit, objectPosition }}
           onError={() => setFailed(true)}

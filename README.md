@@ -2,13 +2,17 @@
 
 Casa Oliva é um site demonstrativo de um restaurante italiano artesanal fictício, especializado em massas artesanais. O projeto integra o portfólio profissional de **Natalia Thomazelli Ferreira**.
 
-A experiência prevista apresenta a transformação dos ingredientes até o prato final com uma abertura cinematográfica controlada pela rolagem, um cardápio interativo e uma simulação de reservas. O cardápio usará preços fictícios e a reserva exibirá uma confirmação visual simulada, sem coletar dados pessoais reais ou efetuar agendamentos e pagamentos.
+A abertura cinematográfica apresenta a transformação dos ingredientes até o prato final. O projeto prevê um cardápio interativo e uma simulação de reservas. O cardápio usará preços fictícios e a reserva exibirá uma confirmação visual simulada, sem coletar dados pessoais reais ou efetuar agendamentos e pagamentos.
 
 ## Estado do desenvolvimento
 
-A Etapa 02 apresenta a proposta de identidade visual em uma página temporária com marca, conceito, paleta, tipografia, logotipos, grafismos e componentes interativos. Os exemplos mantêm seu estado na página e aguardam avaliação visual. Consulte [DESIGN_SYSTEM.md](DESIGN_SYSTEM.md) para a documentação do sistema.
+A Etapa 05 implementa a homepage e a navegação, que aguardam aprovação visual. A abertura **Dos ingredientes à mesa** acompanha a rolagem e oferece uma sequência estática para movimento reduzido. Consulte [CINEMATIC.md](CINEMATIC.md) para detalhes técnicos.
 
-Ao fim dessa página, o link **Fotografia** leva à prévia da Etapa 03. Ela reúne as 13 fotografias geradas por IA, com quatro cenas em sequência, seis pratos e três ambientes fictícios. A integração está concluída e aguarda aprovação visual. Os caminhos, dimensões e tamanhos constam em [ASSETS.md](ASSETS.md).
+A homepage reúne cabeçalho, abertura cinematográfica, nossa história, processo artesanal, pratos em destaque, ambiente, convite de reservas e rodapé. A navegação aponta para `#inicio`, `#historia`, `#cardapio`, `#ambiente` e `#reservas`. O menu móvel fecha por seleção de destino ou Escape.
+
+O cardápio expande os três pratos adicionais na própria página, totalizando seis. O convite de reservas abre um aviso demonstrativo, sem formulário. Cardápio interativo e simulação de reservas pertencem às Etapas 06 e 07.
+
+Durante o desenvolvimento, acrescente `?guia=1` ao endereço local para acessar o manual de marca e a galeria técnica. Consulte [DESIGN_SYSTEM.md](DESIGN_SYSTEM.md) e [ASSETS.md](ASSETS.md) para os detalhes.
 
 ## Tecnologias
 
@@ -39,7 +43,7 @@ O build verifica os tipos e gera os arquivos estáticos em `dist/`. O comando `p
 ## Organização
 
 - `public/` guarda os arquivos estáticos de branding, cenas, cardápio, restaurante, fontes e ícones.
-- `src/App.tsx` e `src/main.tsx` contêm a tela temporária e o ponto de entrada.
+- `src/App.tsx` e `src/main.tsx` contêm a homepage e o ponto de entrada.
 - `src/styles/` reúne os estilos globais e os tokens da paleta.
 - `src/components/` e `src/sections/` reúnem os componentes reutilizáveis e as seções da apresentação.
 - `src/features/` reserva módulos para cardápio e reservas.
