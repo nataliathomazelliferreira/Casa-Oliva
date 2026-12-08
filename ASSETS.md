@@ -6,27 +6,28 @@ A Casa Oliva é uma cantina italiana fictícia de massas artesanais. Use luz lat
 
 ## Inventário fotográfico
 
-Os 13 arquivos previstos são WebP. A desenvolvedora adicionará os arquivos produzidos externamente. Origem, autoria e licença das fotografias ainda estão pendentes. Os textos alternativos abaixo são propostas e devem ser conferidos contra as imagens entregues.
+As 13 imagens WebP foram geradas por inteligência artificial especificamente para o projeto demonstrativo Casa Oliva, conforme informado pela desenvolvedora. A licença específica não foi informada. Os arquivos originais foram preservados. Peso total de **2.886.998 bytes**.
 
-| Caminho no repositório | Dimensões de referência | Proporção | Finalidade | Texto alternativo planejado | Status |
+| Nome | Caminho no repositório | Dimensões reais | Tamanho | Texto alternativo | Status |
 | --- | --- | --- | --- | --- | --- |
-| `public/images/cinematic/01-ingredientes.webp` | Até 1920 × 1080 | 16:9 | Ingredientes | Farinha, ovos, tomates, manjericão e azeite sobre mesa de madeira escura. | Pendente |
-| `public/images/cinematic/02-preparo.webp` | Até 1920 × 1080 | 16:9 | Preparo | Mãos trabalhando massa fresca sobre uma mesa de madeira enfarinhada. | Pendente |
-| `public/images/cinematic/03-transformacao.webp` | Até 1920 × 1080 | 16:9 | Transformação | Massa fresca sendo cortada em tiras de tagliatelle sobre a madeira. | Pendente |
-| `public/images/cinematic/04-prato-final.webp` | Até 1920 × 1080 | 16:9 | Prato final | Tagliatelle ao molho de tomate com manjericão e parmesão em prato de cerâmica. | Pendente |
-| `public/images/menu/tagliatelle-pomodoro.webp` | Até 960 × 720 | 4:3 | Tagliatelle al Pomodoro | Tagliatelle com molho vermelho de tomate e folhas de manjericão. | Pendente |
-| `public/images/menu/fettuccine-alfredo.webp` | Até 960 × 720 | 4:3 | Fettuccine Alfredo | Fettuccine em molho claro de manteiga e parmesão. | Pendente |
-| `public/images/menu/pappardelle-ragu.webp` | Até 960 × 720 | 4:3 | Pappardelle al Ragù | Pappardelle com fitas largas cobertas de ragù de carne. | Pendente |
-| `public/images/menu/ravioli-ricotta.webp` | Até 960 × 720 | 4:3 | Ravioli di Ricotta | Ravioli de ricota e espinafre com folhas de sálvia. | Pendente |
-| `public/images/menu/spaghetti-carbonara.webp` | Até 960 × 720 | 4:3 | Spaghetti alla Carbonara | Spaghetti alla carbonara com guanciale e pecorino ralado. | Pendente |
-| `public/images/menu/tortellini-funghi.webp` | Até 960 × 720 | 4:3 | Tortellini ai Funghi | Tortellini com cogumelos e molho cremoso. | Pendente |
-| `public/images/restaurant/salao-principal.webp` | Até 1600 px de largura | 3:2 proposta | Salão principal | Salão fictício com mesas de madeira, luz quente e toalhas quadriculadas em vermelho e creme. | Pendente |
-| `public/images/restaurant/mesa-posta.webp` | Até 1600 px de largura | 3:2 proposta | Mesa posta | Mesa de madeira com toalha quadriculada, louça de cerâmica e talheres. | Pendente |
-| `public/images/restaurant/cozinha-artesanal.webp` | Até 1600 px de largura | 3:2 proposta | Cozinha artesanal | Bancada da cozinha fictícia com utensílios de preparo de massa e farinha. | Pendente |
+| `01-ingredientes.webp` | `public/images/cinematic/01-ingredientes.webp` | 1672 × 941 px | 265.680 B | Farinha, ovos, tomates, manjericão e azeite sobre uma mesa de madeira escura. | Integrada |
+| `02-preparo.webp` | `public/images/cinematic/02-preparo.webp` | 1672 × 941 px | 283.564 B | Duas mãos sovam a massa numa mesa de madeira enfarinhada. | Integrada |
+| `03-transformacao.webp` | `public/images/cinematic/03-transformacao.webp` | 1672 × 941 px | 312.364 B | Uma mão recolhe tiras de massa fresca ao lado de um cilindro de corte. | Integrada |
+| `04-prato-final.webp` | `public/images/cinematic/04-prato-final.webp` | 1672 × 941 px | 288.508 B | Tagliatelle com molho vermelho, manjericão e queijo ralado em prato de cerâmica. | Integrada |
+| `tagliatelle-pomodoro.webp` | `public/images/menu/tagliatelle-pomodoro.webp` | 960 × 720 px | 169.264 B | Tagliatelle com molho de tomate, queijo ralado e folhas de manjericão em um prato de cerâmica. | Integrada |
+| `fettuccine-alfredo.webp` | `public/images/menu/fettuccine-alfredo.webp` | 960 × 720 px | 158.608 B | Fettuccine em molho cremoso claro com queijo ralado e folhas verdes no centro. | Integrada |
+| `pappardelle-ragu.webp` | `public/images/menu/pappardelle-ragu.webp` | 960 × 720 px | 175.470 B | Fitas largas de pappardelle cobertas com ragù de carne e queijo ralado. | Integrada |
+| `ravioli-ricotta.webp` | `public/images/menu/ravioli-ricotta.webp` | 960 × 720 px | 169.892 B | Ravioli com bordas onduladas, queijo ralado e folhas de sálvia. | Integrada |
+| `spaghetti-carbonara.webp` | `public/images/menu/spaghetti-carbonara.webp` | 960 × 720 px | 166.864 B | Spaghetti em molho cremoso com pedaços de guanciale e queijo ralado. | Integrada |
+| `tortellini-funghi.webp` | `public/images/menu/tortellini-funghi.webp` | 960 × 720 px | 182.564 B | Tortellini com cogumelos fatiados em molho cremoso. | Integrada |
+| `salao-principal.webp` | `public/images/restaurant/salao-principal.webp` | 1122 × 1402 px | 222.610 B | Salão com arco de tijolos, mesas quadriculadas e luz quente. | Integrada |
+| `mesa-posta.webp` | `public/images/restaurant/mesa-posta.webp` | 1122 × 1402 px | 232.312 B | Prato de cerâmica, talheres, taças e vela sobre toalha quadriculada. | Integrada |
+| `cozinha-artesanal.webp` | `public/images/restaurant/cozinha-artesanal.webp` | 1122 × 1402 px | 259.298 B | Massa fresca e rolo sobre a bancada, com panelas de cobre penduradas ao fundo. | Integrada |
+
 
 ## Recursos disponíveis
 
-Os SVGs locais da Etapa 02 em `public/images/branding/` são grafismos do projeto. Estão disponíveis as assinaturas vertical, horizontal e reduzida, cada uma em versões claras e escuras, o símbolo em duas versões, o favicon, o ramo e a textura de papel. Os placeholders são CSS e reutilizam o ornamento existente.
+Os SVGs locais da Etapa 02 em `public/images/branding/` são grafismos do projeto. Estão disponíveis as assinaturas vertical, horizontal e reduzida, cada uma em versões claras e escuras, o símbolo em duas versões, o favicon, o ramo e a textura de papel. O fallback em CSS reutiliza o ornamento existente em caso de falha de carregamento.
 
 ## Continuidade das quatro cenas
 
@@ -45,4 +46,4 @@ Na Etapa 04, avalie uma seção sticky com o progresso da rolagem mapeado a quat
 - Escolha a menor resolução e compressão compatíveis com a textura da foto. Valide o resultado comparando com a arte de origem em dispositivos móveis e desktop.
 - Adicione cada arquivo no caminho indicado e confirme autoria, permissão de uso e descrição alternativa. Atualize o registro correspondente em `src/data/photography.ts` ou `src/data/menu.ts` de `pending` para `available` após confirmar a presença do arquivo.
 - Use dimensões explícitas e proporção reservada, ajustando `object-fit` e `object-position` ao enquadramento. Use lazy loading fora da área inicial e prioridade somente para os recursos essenciais. O componente `AssetImage` monta os caminhos com a base do Vite, inclusive em hospedagem sob subdiretório.
-- Atualize este inventário a cada integração. A Etapa 03 aguarda produção, integração e aprovação das fotografias definitivas.
+- Atualize este inventário a cada integração. A Etapa 03 está implementada e aguarda aprovação visual.

@@ -6,3 +6,5 @@ export type ImageAsset = ImageMetadata & (
   | { status: 'pending' }
   | { status: 'available'; variants?: readonly { path: ImagePath; width: number }[] }
 )
+
+export type Photograph = Extract<ImageAsset, { status: 'available' }> & { width: number; height: number }

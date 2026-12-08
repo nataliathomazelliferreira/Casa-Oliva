@@ -8,7 +8,7 @@ A experiência prevista apresenta a transformação dos ingredientes até o prat
 
 A Etapa 02 apresenta a proposta de identidade visual em uma página temporária com marca, conceito, paleta, tipografia, logotipos, grafismos e componentes interativos. Os exemplos mantêm seu estado na página e aguardam avaliação visual. Consulte [DESIGN_SYSTEM.md](DESIGN_SYSTEM.md) para a documentação do sistema.
 
-Ao fim dessa página, o link **Fotografia** leva à prévia da Etapa 03. Ela reúne o storyboard, os pratos demonstrativos e os ambientes fictícios. Os caminhos, formatos e estados de disponibilidade constam em [ASSETS.md](ASSETS.md).
+Ao fim dessa página, o link **Fotografia** leva à prévia da Etapa 03. Ela reúne as 13 fotografias geradas por IA, com quatro cenas em sequência, seis pratos e três ambientes fictícios. A integração está concluída e aguarda aprovação visual. Os caminhos, dimensões e tamanhos constam em [ASSETS.md](ASSETS.md).
 
 ## Tecnologias
 
