@@ -3,7 +3,7 @@ import { CinematicIntro } from './components/cinematic/CinematicIntro'
 import { SiteFooter } from './components/layout/SiteFooter'
 import { SiteHeader } from './components/layout/SiteHeader'
 import { ArtisanSection } from './sections/ArtisanSection'
-import { FeaturedMenu } from './sections/FeaturedMenu'
+import { MenuExperience } from './features/menu/MenuExperience'
 import { OurStory } from './sections/OurStory'
 import { ReservationCTA } from './sections/ReservationCTA'
 import { RestaurantGallery } from './sections/RestaurantGallery'
@@ -24,7 +24,7 @@ export default function App() {
         <div className="gingham home-gingham" aria-hidden="true" />
         <OurStory />
         <ArtisanSection />
-        <FeaturedMenu />
+        <MenuExperience />
         <RestaurantGallery />
         <ReservationCTA />
       </main>

@@ -17,7 +17,9 @@
   - [x] Homepage editorial e navegação responsiva.
   - [x] Prévia expansível de seis pratos e interface demonstrativa de reservas.
   - [x] Manual de marca e galeria técnica em desenvolvimento.
-- [ ] 06. Cardápio digital interativo.
+- [ ] 06. Cardápio digital interativo — implementado e aguardando aprovação visual.
+  - [x] Seis pratos, filtros por categoria e fichas de detalhes.
+  - [x] Integração com destaques, navegação e convite de reservas.
 - [ ] 07. Sistema demonstrativo de reservas.
 - [ ] 08. Animações e refinamento visual.
 - [ ] 09. Responsividade, acessibilidade e testes.

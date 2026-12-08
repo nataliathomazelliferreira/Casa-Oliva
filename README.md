@@ -10,7 +10,7 @@ A Etapa 05 implementa a homepage e a navegação, que aguardam aprovação visua
 
 A homepage reúne cabeçalho, abertura cinematográfica, nossa história, processo artesanal, pratos em destaque, ambiente, convite de reservas e rodapé. A navegação aponta para `#inicio`, `#historia`, `#cardapio`, `#ambiente` e `#reservas`. O menu móvel fecha por seleção de destino ou Escape.
 
-O cardápio expande os três pratos adicionais na própria página, totalizando seis. O convite de reservas abre um aviso demonstrativo, sem formulário. Cardápio interativo e simulação de reservas pertencem às Etapas 06 e 07.
+A Etapa 06 apresenta o cardápio completo em `#cardapio`, com seis pratos, três filtros e fichas de detalhes disponíveis também nos destaques. A etapa aguarda aprovação visual. Consulte [MENU.md](MENU.md) para arquitetura e manutenção. O convite de reservas apresenta um aviso demonstrativo. A simulação de reservas pertence à Etapa 07.
 
 Durante o desenvolvimento, acrescente `?guia=1` ao endereço local para acessar o manual de marca e a galeria técnica. Consulte [DESIGN_SYSTEM.md](DESIGN_SYSTEM.md) e [ASSETS.md](ASSETS.md) para os detalhes.
 

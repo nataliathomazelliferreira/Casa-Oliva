@@ -1,10 +1,8 @@
 import { AssetImage } from '../components/ui/AssetImage'
 import { Eyebrow } from '../components/ui/Eyebrow'
 import { SectionHeading } from '../components/ui/SectionHeading'
-import { menuItems } from '../data/menu'
+import { formatMenuPrice, menuItems } from '../data/menu'
 import { cinematicScenes, restaurantGallery } from '../data/photography'
-
-const brl = new Intl.NumberFormat('pt-BR', { style: 'currency', currency: 'BRL' })
 
 export function PhotographyPreview() {
   return (
@@ -39,7 +37,7 @@ export function PhotographyPreview() {
               <h4 className="type-subtitle">{name}</h4>
               <p>{description}</p>
               <p className="type-secondary">Ingredientes principais · {ingredients.join(', ')}</p>
-              <p className="photo-price">{brl.format(price)}</p>
+              <p className="photo-price">{formatMenuPrice(price)}</p>
             </li>
           ))}
         </ul>

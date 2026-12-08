@@ -1,6 +1,6 @@
 import type { Photograph } from '../types/media'
 
-type MenuItem = {
+export type MenuItem = {
   id: string
   name: string
   category: 'Massas longas' | 'Massas recheadas'
@@ -17,11 +17,8 @@ export const menuItems: readonly MenuItem[] = [
     name: 'Tagliatelle al Pomodoro',
     category: 'Massas longas',
     price: 49.9,
-    ingredients: [
-      'Tomate',
-      'Manjericão'
-    ],
-    description: 'Tiras de massa fresca envolvidas em molho de tomate e finalizadas com manjericão.',
+    ingredients: ['Farinha', 'Ovos', 'Tomates', 'Manjericão', 'Azeite', 'Parmesão'],
+    description: 'Massa fresca artesanal com molho de tomates, manjericão e parmesão.',
     image: {
       path: 'menu/tagliatelle-pomodoro.webp',
       alt: 'Tagliatelle com molho de tomate, queijo ralado e folhas de manjericão em um prato de cerâmica.',
@@ -35,11 +32,8 @@ export const menuItems: readonly MenuItem[] = [
     name: 'Fettuccine Alfredo',
     category: 'Massas longas',
     price: 54.9,
-    ingredients: [
-      'Manteiga',
-      'Parmesão'
-    ],
-    description: 'Fettuccine com molho de manteiga e parmesão.',
+    ingredients: ['Farinha', 'Ovos', 'Manteiga', 'Parmesão'],
+    description: 'Massa artesanal envolvida em um delicado molho de manteiga e parmesão.',
     image: {
       path: 'menu/fettuccine-alfredo.webp',
       alt: 'Fettuccine em molho cremoso claro com queijo ralado e folhas verdes no centro.',
@@ -53,10 +47,8 @@ export const menuItems: readonly MenuItem[] = [
     name: 'Pappardelle al Ragù',
     category: 'Massas longas',
     price: 64.9,
-    ingredients: [
-      'Ragù de carne'
-    ],
-    description: 'Fitas largas de massa fresca servidas com ragù de carne.',
+    ingredients: ['Farinha', 'Ovos', 'Carne', 'Tomates', 'Ervas'],
+    description: 'Tiras largas de massa fresca acompanhadas de ragù de carne cozido lentamente.',
     image: {
       path: 'menu/pappardelle-ragu.webp',
       alt: 'Fitas largas de pappardelle cobertas com ragù de carne e queijo ralado.',
@@ -70,12 +62,8 @@ export const menuItems: readonly MenuItem[] = [
     name: 'Ravioli di Ricotta',
     category: 'Massas recheadas',
     price: 59.9,
-    ingredients: [
-      'Ricota',
-      'Espinafre',
-      'Sálvia'
-    ],
-    description: 'Ravioli recheado de ricota e espinafre, finalizado com sálvia.',
+    ingredients: ['Farinha', 'Ovos', 'Ricota', 'Espinafre', 'Manteiga', 'Sálvia'],
+    description: 'Massa recheada com ricota e espinafre, finalizada com manteiga e sálvia.',
     image: {
       path: 'menu/ravioli-ricotta.webp',
       alt: 'Ravioli com bordas onduladas, queijo ralado e folhas de sálvia.',
@@ -89,12 +77,8 @@ export const menuItems: readonly MenuItem[] = [
     name: 'Spaghetti alla Carbonara',
     category: 'Massas longas',
     price: 59.9,
-    ingredients: [
-      'Ovos',
-      'Pecorino',
-      'Guanciale'
-    ],
-    description: 'Spaghetti com molho de ovos e pecorino e pedaços de guanciale.',
+    ingredients: ['Massa artesanal', 'Ovos', 'Pecorino', 'Guanciale', 'Pimenta-do-reino'],
+    description: 'Massa artesanal preparada com ovos, pecorino, guanciale e pimenta-do-reino.',
     image: {
       path: 'menu/spaghetti-carbonara.webp',
       alt: 'Spaghetti em molho cremoso com pedaços de guanciale e queijo ralado.',
@@ -108,11 +92,8 @@ export const menuItems: readonly MenuItem[] = [
     name: 'Tortellini ai Funghi',
     category: 'Massas recheadas',
     price: 64.9,
-    ingredients: [
-      'Cogumelos',
-      'Molho cremoso'
-    ],
-    description: 'Tortellini de cogumelos servido com molho cremoso.',
+    ingredients: ['Farinha', 'Ovos', 'Cogumelos', 'Creme', 'Ervas'],
+    description: 'Massa recheada acompanhada de cogumelos e molho cremoso.',
     image: {
       path: 'menu/tortellini-funghi.webp',
       alt: 'Tortellini com cogumelos fatiados em molho cremoso.',
@@ -122,3 +103,9 @@ export const menuItems: readonly MenuItem[] = [
     }
   }
 ]
+
+const prices = new Intl.NumberFormat('pt-BR', { style: 'currency', currency: 'BRL' })
+
+export function formatMenuPrice(price: number) {
+  return prices.format(price)
+}

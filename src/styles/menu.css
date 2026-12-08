@@ -1,0 +1,84 @@
+@layer components {
+  .featured-menu-link { margin-block-start: 2rem; }
+  .dish-card .button--editorial { margin-block-start: .35rem; }
+  .dish-category { margin-block-start: .7rem; }
+  .dish-category + .dish-heading { margin-block-start: .35rem; }
+
+  .digital-menu { background: var(--color-surface); border-block-start: 1px solid var(--color-border); }
+  .menu-introduction {
+    display: grid; justify-items: center; text-align: center; gap: var(--space-sm);
+    padding: clamp(1.5rem, 5vw, 4rem) var(--gutter);
+    border: 1px solid var(--color-border);
+    outline: 1px solid color-mix(in srgb, var(--color-border) 45%, transparent);
+    outline-offset: -.4rem;
+  }
+  .menu-introduction .type-main { color: var(--color-primary); }
+  .menu-introduction > p:last-child { max-width: 56ch; }
+  .menu-introduction .decorative-divider, .menu-ending .decorative-divider { width: min(10rem, 100%); }
+  .menu-demo { margin-block: 1rem 2rem; }
+  .menu-controls {
+    display: flex; flex-wrap: wrap; gap: .75rem 1rem; align-items: center; justify-content: space-between;
+    border-block: 1px solid var(--color-border); padding-block: .8rem; margin-block-end: var(--space-lg);
+  }
+  .menu-filters { display: flex; flex-wrap: wrap; gap: .5rem; }
+  .menu-filters > .button { padding-inline: .8rem; }
+  .menu-grid { display: grid; gap: clamp(1.5rem, 4vw, 3rem); list-style: none; }
+  .menu-grid > li {
+    min-width: 0;
+    border-block-end: 1px solid color-mix(in srgb, var(--color-border) 55%, transparent);
+    padding-block-end: .75rem;
+  }
+  .menu-grid img { transition: transform var(--duration-fast) var(--ease-gentle); }
+  .menu-empty { padding-block: var(--space-lg); }
+  .menu-ending {
+    display: grid; justify-items: center; gap: var(--space-sm); text-align: center;
+    padding-block-start: var(--space-xl);
+  }
+  .menu-ending .button { margin-block-start: .45rem; }
+
+  html:has(.dish-dialog[open]) { overflow: hidden; scrollbar-gutter: stable; }
+  .dish-dialog {
+    position: fixed; inset: 0; margin: auto;
+    width: min(calc(100% - 1.25rem), 59rem); max-height: calc(100dvh - 1.25rem);
+    overflow: auto; overscroll-behavior: contain;
+    background: var(--color-surface); color: var(--color-ink);
+    border: 1px solid var(--color-border); padding: 0;
+    opacity: 0; transform: translateY(.5rem);
+    transition: opacity var(--duration-fast) var(--ease-gentle),
+      transform var(--duration-fast) var(--ease-gentle),
+      display var(--duration-fast) allow-discrete, overlay var(--duration-fast) allow-discrete;
+  }
+  .dish-dialog[open] { opacity: 1; transform: none; }
+  @starting-style {
+    .dish-dialog[open] { opacity: 0; transform: translateY(.5rem); }
+  }
+  .dish-dialog::backdrop { background: color-mix(in srgb, var(--color-surface-dark) 80%, transparent); }
+  .dish-dialog-layout { display: grid; }
+  .dish-dialog-top {
+    position: sticky; inset-block-start: 0; z-index: 1; display: flex; justify-content: end;
+    padding: .6rem 1rem; background: var(--color-surface);
+    border-block-end: 1px solid color-mix(in srgb, var(--color-border) 45%, transparent);
+  }
+  .dish-dialog-copy { display: grid; gap: var(--space-sm); padding: clamp(1rem, 3vw, 2rem); align-content: start; }
+  .dish-dialog-copy .type-section { font-size: clamp(2.15rem, 5vw, 3.4rem); }
+  .dish-dialog-price { color: var(--color-primary); font-weight: 700; }
+  .dish-dialog-copy ul { list-style: disc; padding-inline-start: 1.3rem; }
+  @media (min-width: 38rem) {
+    .menu-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  }
+  @media (min-width: 50rem) {
+    .dish-dialog-layout { grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr); align-items: start; }
+    .dish-dialog-top { grid-column: 1 / -1; }
+    .dish-dialog-layout > .asset-image { margin: 1rem 0 1rem 1rem; }
+  }
+  @media (min-width: 70rem) {
+    .menu-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  }
+  @media (hover: hover) and (prefers-reduced-motion: no-preference) {
+    .menu-grid .dish-card:hover img { transform: scale(1.025); }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .dish-dialog { transition: none; }
+    .dish-dialog, .dish-dialog[open] { transform: none; }
+  }
+}

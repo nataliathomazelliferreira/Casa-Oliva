@@ -63,10 +63,7 @@
   .dish-heading { display: flex; flex-wrap: wrap; gap: .35rem .7rem; align-items: baseline; justify-content: space-between; margin: .9rem 0 .5rem; }
   .dish-heading h3 { font-size: clamp(1.65rem, 2.8vw, 2.3rem); }
   .dish-heading p { font-weight: 700; color: var(--color-primary); white-space: nowrap; }
-  .featured-disclosure { margin-block-start: 2rem; }
-  .featured-disclosure > .featured-dishes { margin-block-start: 2rem; }
-  .featured-disclosure > summary::-webkit-details-marker, .reservation-disclosure > summary::-webkit-details-marker { display: none; }
-  .featured-disclosure:not([open]) .label-open, .featured-disclosure[open] .label-closed { display: none; }
+  .reservation-disclosure > summary::-webkit-details-marker { display: none; }
   .restaurant-heading { margin-block-end: 2rem; }
   .restaurant-photos { display: grid; gap: 1.35rem; }
   .restaurant-photos figcaption {
